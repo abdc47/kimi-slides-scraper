@@ -1,0 +1,16 @@
+# 临时输出
+output/
+kimi_slides_output/
+kimi_verify_output/
+
+# Python
+__pycache__/
+*.pyc
+
+# 系统
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
